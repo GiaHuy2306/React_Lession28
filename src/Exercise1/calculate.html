@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise1</title>
+</head>
+<body>
+    <script>
+        function calculate (sum) {
+            console.log(`${sum}`);
+        }
+
+        function handleData (a, b, callback) {
+            const result = `Tong: ${a+b}`;
+            callback(result);
+        }
+
+        handleData(2, 3, calculate);
+    </script>
+</body>
+</html>

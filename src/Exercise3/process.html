@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise3</title>
+  </head>
+  <body>
+    <script>
+      function getElement(index) {
+        console.log("Phan tu thu: ", index);
+      }
+
+      function processArray(array, callback) {
+        setTimeout(() => {
+          for (let i = 0; i < array.length; i++) {
+            callback(i);
+          }
+        }, 1000);
+      }
+      const numbers = [10, 20, 30, 40, 50, 60];
+      processArray(numbers, getElement);
+    </script>
+  </body>
+</html>

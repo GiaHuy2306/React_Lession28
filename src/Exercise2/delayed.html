@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise2</title>
+</head>
+<body>
+    <script>
+        function getTime (time) {
+            console.log("Thoi gian hien tai: ", time);
+        }
+
+        function delayedCallback (delay, callback) {
+            setTimeout(() => {
+                const now = new Date().toLocaleTimeString();
+                callback(now);
+            }, delay);
+        }
+
+        delayedCallback (1000, getTime);
+    </script>
+</body>
+</html>
